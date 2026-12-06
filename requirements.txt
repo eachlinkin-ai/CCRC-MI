@@ -1,0 +1,10 @@
+# Release verification environment: Python 3.12.
+# Install the appropriate CPU/CUDA build of torch 2.6.0 for your platform.
+numpy==2.4.5
+scipy==1.15.2
+pandas==3.0.3
+scikit-learn==1.9.0
+torch==2.6.0
+mne==1.12.1
+matplotlib==3.10.9
+openpyxl==3.1.5
