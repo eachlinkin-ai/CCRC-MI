@@ -5,7 +5,7 @@ Code and supplementary material for **CCRC-MI: Geometry-Conditioned Counterfactu
 **Authors:** Zhengliang Li and Jianwei Tai (corresponding author).
 
 - Zhengliang Li: School of Mathematical Sciences, Anhui University, Hefei, Anhui, China.
-- Jianwei Tai: School of Internet, Anhui University, Hefei, Anhui, China.
+- Jianwei Tai: School of Internet, Anhui University, Hefei, Anhui, China; Hefei Institute for Public Safety Research, Tsinghua University, Hefei 230601, Anhui, China.
 
 ## Supplementary Material
 
@@ -21,7 +21,7 @@ The supplement contains:
 6. Audit uncertainty, operator sensitivity, and runtime measurements.
 7. Implementation provenance for the audited configurations.
 
-Version: camera-ready supplementary material, December 6, 2026.
+Version: camera-ready supplementary material, December 7, 2026 (author affiliation updated).
 Section and table numbers refer to this standalone supplement.
 
 ## Code
